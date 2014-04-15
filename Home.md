@@ -2,4 +2,6 @@
 * [[Products, Options and Fees]]
 * [[Callbacks]]
 
-### API (Docs Coming Soon)
+### API
+ * [Intro](API)
+ * [Sellers](API#sellers)
