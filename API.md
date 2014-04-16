@@ -65,3 +65,86 @@ __Update__
 __Delete__
 
     $ http DELETE /api/sellers/:sellerId/callbacks/:id
+
+Customers
+---------
+
+__List__
+
+    $ http /api/customers
+
+__Get__
+
+    $ http /api/customers/:id
+
+__Create__
+
+    $ http -f POST /api/customers contact[first_name]="Scatman" contact[last_name]="John" contact[email]="imthescatman@scatman.com"
+
+__Update__
+
+    $ http -f PUT /api/customers/:id contact[email]="john@scatman.com"
+
+__Delete__
+
+    $ http DELETE /api/customers/:id
+
+
+### Orders
+
+__List__
+
+    $ http /api/customers/:customerId/orders
+
+__Get__
+
+    $ http /api/customers/:customerId/orders/:id
+
+__Create__
+
+    $ http -f POST /api/customers/:customerId/orders products[4]="myappdomain.com" products[7]="My App Instance"
+
+
+### Transactions
+
+__List__
+
+    $ http /api/customers/:customerId/transactions
+
+__Get__
+
+    $ http /api/customers/:customerId/transactions/:id
+
+
+### Products
+
+__List__
+
+    $ http /api/customers/:customerId/products
+
+__Get__
+
+    $ http /api/customers/:customerId/products/:id
+
+
+### Payment Methods
+
+__List__
+
+    $ http /api/customers/:customerId/paymentmethods
+
+__Get__
+
+    $ http /api/customers/:customerId/paymentmethods/:id
+
+__Create__
+
+    $ http -f POST /api/customers/:customerId/paymentmethods account[number]="6011000000000012" account[expiration_month]="04" account[expiration_year]="18" contact[first_name]="David" contact[last_name]="Greene" contact[address]="4444 Wisteria Ln." contact[city]="Edmondton" contact[state]="OK" contact[zip]="73071" contact[country]="US"
+
+__Update__
+
+    $ http -f PUT /api/customers/:customerId/paymentmethods/:id account[number]="6011000000000012" account[expiration_month]="04" account[expiration_year]="22" contact[first_name]="David" contact[last_name]="Greene" contact[address]="4444 Wisteria Ln." contact[city]="Edmondton" contact[state]="OK" contact[zip]="73071" contact[country]="US"
+
+__Delete__
+
+    $ http DELETE /api/customers/:customerId/paymentmethods/:id
