@@ -44,6 +44,7 @@ __Delete__
 
 
 ### Callbacks
+Checkout the [Callbacks](Callbacks) wiki page for more information.
 
 __List__
 
@@ -69,6 +70,7 @@ __Delete__
 
 Products
 --------
+Checkout the [Products, Options and Fees](Products,-Options-and-Fees) wiki page for more information.
 
 __List__
 
