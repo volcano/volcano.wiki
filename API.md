@@ -1,6 +1,6 @@
-An API key can be easily created via the control panel. You'll need to save it to fuel/app/config/development/db.php for local testing and specify an api_key param for production requests.
+An API key can be easily created via Control Panel -> Settings -> API Keys. You may save the key to `fuel/app/config/development/db.php` for easy local testing. An api_key parameter must be provided for production requests.
 
-The examples below are just that - _examples_. Take a look at the API controllers and validation classes for full details. The API will respond appropriately if any required parameters are missing.
+The examples below ([using HTTPie](https://github.com/jkbr/httpie)) are just that - _examples_. Take a look at the [API controllers](https://github.com/volcano/billing/tree/master/fuel/modules/api/classes/controller) and [validation classes](https://github.com/volcano/billing/tree/master/fuel/app/classes/validation) for the full list of supported parameters. The API will respond appropriately if any required parameters are missing.
 
 Don't forget to include your domain for the request URIs below!
 
