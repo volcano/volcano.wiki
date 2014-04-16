@@ -148,3 +148,73 @@ __Update__
 __Delete__
 
     $ http DELETE /api/customers/:customerId/paymentmethods/:id
+
+
+Products
+--------
+
+__List__
+
+    $ http /api/products
+
+__Get__
+
+    $ http /api/products/:id
+
+__Create__
+
+    $ http -f POST /api/products
+
+__Update__
+
+    $ http -f PUT /api/products/:id
+
+__Delete__
+
+    $ http DELETE /api/products/:id
+
+
+### Options
+
+__List__
+
+    $ http /api/products/:productId/options
+
+__Get__
+
+    $ http /api/products/:productId/options/:id
+
+__Create__
+
+    $ http -f POST /api/products/:productId/options
+
+__Update__
+
+    $ http -f PUT /api/products/:productId/options/:id
+
+__Delete__
+
+    $ http DELETE /api/products/:productId/options/:id
+
+
+### Fees
+
+__List__
+
+    $ http /api/products/:productId/options/:optionId/fees
+
+__Get__
+
+    $ http /api/products/:productId/options/:optionId/fees/:id
+
+__Create__
+
+    $ http -f POST /api/products/:productId/options/:optionId/fees
+
+__Update__
+
+    $ http -f PUT /api/products/:productId/options/:optionId/fees/:id
+
+__Delete__
+
+    $ http DELETE /api/products/:productId/options/:optionId/fees/:id
