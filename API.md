@@ -82,11 +82,11 @@ __Get__
 
 __Create__
 
-    $ http -f POST /api/products
+    $ http -f POST /api/products name="Web Hosting"
 
 __Update__
 
-    $ http -f PUT /api/products/:id
+    $ http -f PUT /api/products/:id name="Hosting"
 
 __Delete__
 
@@ -105,11 +105,11 @@ __Get__
 
 __Create__
 
-    $ http -f POST /api/products/:productId/options
+    $ http -f POST /api/products/:productId/options name="Virtual Private Server"
 
 __Update__
 
-    $ http -f PUT /api/products/:productId/options/:id
+    $ http -f PUT /api/products/:productId/options/:id name="VPS"
 
 __Delete__
 
@@ -128,11 +128,11 @@ __Get__
 
 __Create__
 
-    $ http -f POST /api/products/:productId/options/:optionId/fees
+    $ http -f POST /api/products/:productId/options/:optionId/fees name="Subscription" interval="1" interval_unit="month" interval_price="9.99"
 
 __Update__
 
-    $ http -f PUT /api/products/:productId/options/:optionId/fees/:id
+    $ http -f PUT /api/products/:productId/options/:optionId/fees/:id interval_price="7.99"
 
 __Delete__
 
@@ -215,6 +215,8 @@ __Create__
     $ http -f POST /api/customers/:customerId/paymentmethods account[number]="6011000000000012" account[expiration_month]="04" account[expiration_year]="18" contact[first_name]="David" contact[last_name]="Greene" contact[address]="4444 Wisteria Ln." contact[city]="Edmondton" contact[state]="OK" contact[zip]="73071" contact[country]="US"
 
 __Update__
+
+Currently, all account and contact information must be provided when updating a payment method.
 
     $ http -f PUT /api/customers/:customerId/paymentmethods/:id account[number]="6011000000000012" account[expiration_month]="04" account[expiration_year]="22" contact[first_name]="David" contact[last_name]="Greene" contact[address]="4444 Wisteria Ln." contact[city]="Edmondton" contact[state]="OK" contact[zip]="73071" contact[country]="US"
 
