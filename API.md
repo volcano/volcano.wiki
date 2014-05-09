@@ -258,11 +258,13 @@ __Get__
 
 __Create__
 
+To use an existing contact, simply provide a contact ID via contact=:id. To create a new contact, provide an array of data (as shown below).
+
     $ http -f POST /api/customers/:customerId/paymentmethods account[number]="6011000000000012" account[expiration_month]="04" account[expiration_year]="18" contact[first_name]="David" contact[last_name]="Greene" contact[address]="4444 Wisteria Ln." contact[city]="Edmondton" contact[state]="OK" contact[zip]="73071" contact[country]="US"
 
 __Update__
 
-Currently, all account and contact information must be provided when updating a payment method.
+All account info must be provided when updating a payment method. To use a different contact, simply provide a contact ID via contact=:id. To update the payment method's existing contact info, all contact information must be provided (as shown below).
 
     $ http -f PUT /api/customers/:customerId/paymentmethods/:id account[number]="6011000000000012" account[expiration_month]="04" account[expiration_year]="22" contact[first_name]="David" contact[last_name]="Greene" contact[address]="4444 Wisteria Ln." contact[city]="Edmondton" contact[state]="OK" contact[zip]="73071" contact[country]="US"
 
