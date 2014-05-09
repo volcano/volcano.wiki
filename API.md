@@ -156,7 +156,7 @@ __Create__
 
 __Update__
 
-    $ http -f PUT /api/customers/:id contact[email]="john@scatman.com"
+    $ http -f PUT /api/customers/:id balance="-10.00"
 
 __Delete__
 
