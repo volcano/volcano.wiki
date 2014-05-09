@@ -163,6 +163,29 @@ __Delete__
     $ http DELETE /api/customers/:id
 
 
+### Contacts
+
+__List__
+
+    $ http /api/customers/:customerId/contacts
+
+__Get__
+
+    $ http /api/customers/:customerId/contacts/:id
+
+__Create__
+
+    $ http -f POST /api/customers/:customerId/contacts first_name="Scatman" last_name="John" email="imthescatman@scatman.com"
+
+__Update__
+
+    $ http -f PUT /api/customers/:customerId/contacts/:id email="john@scatman.com"
+
+__Delete__
+
+    $ http DELETE /api/customers/:customerId/contacts/:id
+
+
 ### Orders
 
 __List__
