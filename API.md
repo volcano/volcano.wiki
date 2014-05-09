@@ -20,6 +20,29 @@ __Update__
     $ http -f PUT /api/sellers/:id name="Company XYZ"
 
 
+### Contacts
+
+__List__
+
+    $ http /api/sellers/:sellerId/contacts
+
+__Get__
+
+    $ http /api/sellers/:sellerId/contacts/:id
+
+__Create__
+
+    $ http -f POST /api/sellers/:sellerId/contacts company_name="Company ABC, Inc" email="support@companyabc.com"
+
+__Update__
+
+    $ http -f PUT /api/sellers/:sellerId/contacts/:id company_name="ABC, Inc"
+
+__Delete__
+
+    $ http DELETE /api/sellers/:sellerId/contacts/:id
+
+
 ### Gateways
 
 __List__
