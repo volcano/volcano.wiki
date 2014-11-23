@@ -116,6 +116,44 @@ __Delete__
     $ http DELETE /api/products/:id
 
 
+### Metas
+
+__List__
+
+    $ http /api/products/:productId/metas
+
+__Get__
+
+    $ http /api/products/:productId/metas/:id
+
+__Create__
+
+    $ http -f POST /api/products/:productId/metas name="Capacity"
+
+__Update__
+
+    $ http -f PUT /api/products/:productId/metas/:id name="Size"
+
+
+### Meta Options
+
+__List__
+
+    $ http /api/products/:productId/metas/:metaId/options
+
+__Get__
+
+    $ http /api/products/:productId/metas/:metaId/options/:id
+
+__Create__
+
+    $ http -f POST /api/products/:productId/metas/:metaId/options value="128GB"
+
+__Update__
+
+    $ http -f PUT /api/products/:productId/metas/:metaId/options/:id value="1TB"
+
+
 ### Options
 
 __List__
