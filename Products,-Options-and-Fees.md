@@ -4,6 +4,8 @@ Products
 --------
 A "product" (also known as a product line) is a group of individual "product options".
 
+Products can have metas and meta options. For example, "Size" could be a product meta with "Small", "Medium" and "Large" as meta options. Meta options can then be attached to product options (e.g., Virtual Private Server Size:Large).
+
 Product Options
 ---------------
 __Product options are the individual entities that a customer can purchase / subscribe to.__ At the moment, product options are limited to a "name" but support for additional custom meta data (size, color, weight, etc) could be added in the future.
