@@ -309,3 +309,12 @@ All account info must be provided when updating a payment method. To use a diffe
 __Delete__
 
     $ http DELETE /api/customers/:customerId/paymentmethods/:id
+
+
+### Endpoints
+
+__List__
+
+The Endpoints API returns all available Volcano APIs.
+
+    $ http /api/endpoints
