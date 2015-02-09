@@ -67,7 +67,7 @@ __Delete__
 
 
 ### Callbacks
-Checkout the [Callbacks](Callbacks) wiki page for more information.
+Checkout the [[Callbacks]] wiki page for more information.
 
 __List__
 
@@ -93,7 +93,7 @@ __Delete__
 
 Products
 --------
-Checkout the [Products, Options and Fees](Products,-Options-and-Fees) wiki page for more information.
+Checkout the [[Products, Options and Fees]] wiki page for more information.
 
 __List__
 
@@ -315,6 +315,6 @@ __Delete__
 
 __List__
 
-The Endpoints API returns all available Volcano APIs.
+The Endpoints API returns all available Volcano APIs. Checkout the [[Endpoints & SDKs]] wiki page for more information.
 
     $ http /api/endpoints
