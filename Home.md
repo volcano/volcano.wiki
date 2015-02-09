@@ -7,3 +7,4 @@
  * [Sellers](API#sellers)
  * [Products](API#products-1)
  * [Customers](API#customers)
+ * [Endpoints](API#endpoints)
