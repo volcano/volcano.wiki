@@ -315,6 +315,6 @@ __Delete__
 
 __List__
 
-The Endpoints API returns all available Volcano APIs. Checkout the [[Endpoints & SDKs]] wiki page for more information.
+The Endpoints API returns all available Volcano APIs. Checkout the [Endpoints & SDKs](../Endpoints-&-SDKs) wiki page for more information.
 
     $ http /api/endpoints
